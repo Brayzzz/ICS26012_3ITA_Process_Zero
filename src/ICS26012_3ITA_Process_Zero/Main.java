@@ -1,7 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
 
-// Main Menu
+// Main Men
 
 public class Main extends JFrame {
    
